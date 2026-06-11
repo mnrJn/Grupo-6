@@ -1,0 +1,101 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ border:0; 
+ margin:0;
+    
+}
+.geral{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+ 
+}
+body{
+    background-color:#bc79ff;
+    display: flex;
+
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+
+    padding:40px;
+}
+.h{
+    justify-content: center;
+    width:201vh;
+    
+}
+.s{
+    position: relative;
+    left: 600px;
+}
+header h1{
+    color: white;
+    position: relative;
+    left:50px;
+
+}
+button{
+    font-size:20px;
+    background-color: #bc79ff;
+    color: white;
+    text-decoration: underline ;
+}
+.container{
+   align-items: center;
+   margin: auto;
+   justify-content: center;
+  
+
+
+    
+   
+}
+main{
+   
+     align-items: center;
+    justify-content: center;
+    height: 700px;
+    width: 900px;
+    border-radius: 20px;
+     position: relative;
+   left: 500px;
+   display: flex;
+
+
+    
+}
+.c{
+    display: flex;
+}
+.w{
+    margin: 30px;
+    color: #ffffff;
+    background-color: #48157a;
+    border-radius: 20px;
+    font-size: 30px;
+    width:200px;
+    height: 100px;
+}
+ 
+a{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    width:100%;
+    height:100%;
+    text-decoration: none;
+    color:white;
+    cursor: pointer;
+
+}
+.hr{
+    border: 20px white;
+}
+.w:hover{
+   background-color: #6f25b8;   
+}
